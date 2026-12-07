@@ -21,6 +21,7 @@ Példaként bármely más eddig dokumentált recept megtekinthető.
 | [Gluténmentes palacsinta](./global/glutenfree_pancake.md)                  | Glutánmentes             | 1.5                   | Más liszttel          |
 | [Humusz](./global/humusz.md)                                               | Glutánmentes, Vegán      | 0.5                   | Igen                  |
 | [Kakaós csiga (Horváth Ilona könyv)](./global/kakaos_csiga.md)             | -                        | 2.5                   | Nem                   |
+| [Kakaós kevert (Anya süti)](./global/kakaos_kevert.md)                     | -                        | 0.5                   | Nem                   |
 | [Kiadós teasütemény](./global/kiados_teasutemeny.md)                       | -                        | 3                     | Igen                  |
 | [Krumplis pogácsa](./global/krumplis_pogacsa.md)                           | -                        | 3                     | Igen                  |
 | [Laktovegán Városi Rögtönzés](./global/laktovegan_varosi_rogtonzes.md)     | Glutánmentes, Laktovegán | 1                     | Igen                  |
