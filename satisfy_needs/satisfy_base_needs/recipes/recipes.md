@@ -18,6 +18,7 @@ Példaként bármely más eddig dokumentált recept megtekinthető.
 | [Anya gluténmentes túrógombóca](./global/anya_glutenmentes_turogomboca.md) | Glutánmentes, Laktovegán | ?                     | Igen                  |
 | [Amerikai (vastag, lágy) palacsinta tészta](./global/usa_cake.md)          | -                        | 1                     | Igen                  |
 | [Borsós fetás pástétom](./global/borsos_fetas_pastetom.md)                 | Laktovegán               | 0.5                   | Igen                  |
+| [Csavart sajtos ropogós](./global/csavart_sajtos_ropogos.md)               | -                        | 2.0                   | Igen                  |
 | [Gluténmentes palacsinta](./global/glutenfree_pancake.md)                  | Glutánmentes             | 1.5                   | Más liszttel          |
 | [Humusz](./global/humusz.md)                                               | Glutánmentes, Vegán      | 0.5                   | Igen                  |
 | [Kakaós csiga (Horváth Ilona könyv)](./global/kakaos_csiga.md)             | -                        | 2.5                   | Nem                   |
